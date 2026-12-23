@@ -64,7 +64,7 @@ Id: nz-rheumaticfever-condition
 
 * stage 0..0      // don't need this as there are no formal stage conventions in RF diagnosis
 
-* evidence 0..3
+* evidence 0..*
 * evidence.code from rf-observation-diagnosisgroup-code (preferred)
 * evidence.code ^short = "Identifies the GROUPing of diagnosis data in the linked Observation instance"
 * evidence.detail only Reference(RheumaticFeverDiagnosisGroup)
