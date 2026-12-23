@@ -16,6 +16,8 @@ Description:  "This value set includes codes for the RF secondary prophylaxis me
 * $sct#1003755004 "Allergy to latex"                                  // a.k.a "Latex (if gloves used)"
 * $sct#417930000 "Allergy to adhesive agent"                          // a.k.a  "Tape"
 * $sct#419511003 "Propensity to adverse reactions to drug (finding)"  // a.k.a "Other"
+* $sct#91935009 "Allergy to peanut"                                   // a.k.a "Peanut"
+* $sct#782594005 "Allergy to soy protein"                             // a.k.a "Soya"
 
 * include codes from system $rfnzt where concept descendant-of #nz-specific-medication-allergy-codes
 // * $sctNZ#332571000210107 "Allergy to benzathine penicillin"
